@@ -1,0 +1,4 @@
+/build/
+*.wal
+*.wal.bak
+__pycache__/
